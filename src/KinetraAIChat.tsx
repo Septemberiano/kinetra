@@ -286,8 +286,9 @@ export default function KinetraAIChat() {
       return {
         reply:
           "Kami memiliki portofolio proyek live serta katalog template siap pakai:\n\n" +
-          "Portofolio Live Web Application:\n" +
-          "• Teman Tix (https://temantix.com) - Platform e-ticketing konser & event (50rb+ pengguna)\n\n" +
+          "Portofolio Live Website & Web Application:\n" +
+          "• Teman Tix (https://temantix.com) - Platform e-ticketing konser & event (50rb+ pengguna)\n" +
+          "• Gemilang Construction (https://gemilang-construction.vercel.app) - Kontraktor bangunan & jasa las fabrikasi besi\n\n" +
           "Katalog Template Siap Pakai:\n" +
           "• Medika Care (Klinik & Faskes 24 Jam)\n" +
           "• Ruang Singgah (Kos, Penginapan & Properti)\n" +

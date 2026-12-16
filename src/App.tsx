@@ -897,6 +897,45 @@ const projects = [
     ),
   },
   {
+    badge: "Konstruksi & Jasa Las",
+    title: "Gemilang Construction",
+    url: "https://gemilang-construction.vercel.app/",
+    description:
+      "Website profil kontraktor bangunan & fabrikasi las besi dengan galeri sebelum & sesudah, daftar proyek, FAQ, dan tombol konsultasi WhatsApp langsung.",
+    result: "Live Website & Konsultasi WA Langsung",
+    color: "#2852a8",
+    content: (
+      <div className="group relative h-full w-full overflow-hidden bg-[#f4f7fb]">
+        <img
+          src="/portfolio/gemilang-construction.jpg"
+          alt="Gemilang Construction - Kontraktor Bangunan & Jasa Las Fabrikasi Besi"
+          className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-105"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0b1d35]/90 via-[#0b1d35]/20 to-transparent" />
+        <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/95 backdrop-blur border border-blue-200 px-2.5 py-1 text-[10px] font-bold text-[#0b1d35] shadow-xs">
+            <span className="size-1.5 rounded-full bg-emerald-500 animate-pulse" />
+            gemilang-construction.vercel.app
+          </span>
+          <span className="rounded-md bg-[#2852a8] text-white px-2 py-0.5 text-[9px] font-extrabold uppercase shadow-xs">
+            Live Website
+          </span>
+        </div>
+        <div className="absolute bottom-3 left-3 right-3 flex items-end justify-between">
+          <div>
+            <div className="text-white font-black text-xs">Gemilang Construction</div>
+            <div className="text-slate-200 text-[10px] mt-0.5">
+              Konstruksi &amp; Fabrikasi Las Besi
+            </div>
+          </div>
+          <span className="rounded-lg bg-[#25D366] text-white font-black text-[9px] px-2 py-1 shadow">
+            Konsultasi WA
+          </span>
+        </div>
+      </div>
+    ),
+  },
+  {
     badge: "Manufaktur",
     title: "Nusa Furni Catalog",
     description:
@@ -1740,7 +1779,7 @@ export default function App() {
               title="Proyek nyata, hasil yang terukur"
               description="Bukan hanya sekadar halaman indah. Setiap website kami desain dengan fokus meningkatkan konversi, mempermudah order WhatsApp, dan membangun citra profesional."
             />
-            <div className="mt-14 grid gap-6 lg:grid-cols-3">
+            <div className="mt-14 grid gap-6 md:grid-cols-2">
               {projects.map((project) => (
                 <article
                   key={project.title}
@@ -1761,9 +1800,14 @@ export default function App() {
                             href={project.url}
                             target="_blank"
                             rel="noreferrer"
-                            className="inline-flex items-center gap-1.5 rounded-lg border border-amber-300/80 bg-amber-50 px-2.5 py-1 text-[11px] font-bold text-amber-800 hover:bg-amber-100 transition shadow-xs"
+                            className="inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-[11px] font-bold transition shadow-xs hover:opacity-85"
+                            style={{
+                              color: project.color,
+                              borderColor: `${project.color}40`,
+                              backgroundColor: `${project.color}12`,
+                            }}
                           >
-                            <span>Buka temantix.com</span>
+                            <span>Buka {new URL(project.url).hostname}</span>
                             <i className="fa-solid fa-arrow-up-right-from-square text-[10px]" />
                           </a>
                         )}
