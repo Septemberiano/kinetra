@@ -1,7 +1,7 @@
 import { useState, useEffect, type ReactNode } from "react";
 import KinetraAIChat from "./KinetraAIChat";
 
-const WA_NUMBER = "628983680129";
+const WA_NUMBER = "6285113749198";
 const WA_BASE_URL = `https://wa.me/${WA_NUMBER}`;
 const WA_LINK = `${WA_BASE_URL}?text=Halo%20Kinetra%2C%20saya%20ingin%20konsultasi%20website.`;
 const CURRENT_YEAR = new Date().getFullYear();
